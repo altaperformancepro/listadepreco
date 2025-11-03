@@ -1,14 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="pt-br">
 <head>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>LISTA DE PREÇO MANTECORP</title>
-<meta name="theme-color" content="#0a64ff"/>
+<meta content="#0a64ff" name="theme-color"/>
 <style>
 /* ============ Design Tokens ============ */
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -206,1992 +206,1904 @@ html[data-theme="preto"]{
 </style>
 </head>
 <body>
-  <header class="header" role="banner">
-    <div class="header-inner">
-      <div class="brand-row">
-        <div class="logo">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M3 12a9 9 0 1018 0 9 9 0 10-18 0Z" stroke="currentColor" stroke-width="2"/>
-            <path d="M8 12l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-          <span>LISTA DE PREÇO MANTECORP</span>
-        </div>
-        <span id="updatedAt" class="badge">Atualizado agora</span>
-      </div>
-      <p class="subtitle">Catálogo otimizado para mobile · modo claro/escuro · filtros rápidos · <span id="counter" class="kbd">0/0 itens</span></p>
-
-      <div class="search-wrap">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M21 21l-4.3-4.3m1.8-5.2a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-        <input id="search" class="search" placeholder="Buscar por produto ou apresentação..." inputmode="search" autocomplete="off" />
-        <button class="clear-btn" id="clearBtn" type="button">Limpar</button>
-      </div>
-
-      <div class="chips" aria-label="Filtros rápidos" id="chips"></div>
-<div class="chips" aria-label="Cores do tema" id="themeChips"><button class="chip" data-theme="laranja">Laranja</button><button class="chip" data-theme="azul">Azul</button><button class="chip" data-theme="verde">Verde</button><button class="chip" data-theme="branco">Branco</button><button class="chip" data-theme="preto">Preto</button></div>
-
-      <div class="discounts" role="region" aria-label="Simulador de descontos">
-        <div class="discount-bar" aria-live="polite">
-          <span class="disc-label">% de desconto PF (simulação):</span>
-          <div class="disc-controls">
-            <button class="btn" id="minusPF" type="button" aria-label="Diminuir desconto PF">−</button>
-            <div class="disc-value"><span id="discPF">0</span>%</div>
-            <button class="btn" id="plusPF" type="button" aria-label="Aumentar desconto PF">+</button>
-          </div>
-        </div>
-        <div class="discount-bar" aria-live="polite">
-          <span class="disc-label">% de desconto PMC (simulação):</span>
-          <div class="disc-controls">
-            <button class="btn" id="minusPMC" type="button" aria-label="Diminuir desconto PMC">−</button>
-            <div class="disc-value"><span id="discPMC">0</span>%</div>
-            <button class="btn" id="plusPMC" type="button" aria-label="Aumentar desconto PMC">+</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main class="container">
-    <!-- IMPORTANTE: cole aqui os <article class="card"> existentes do seu arquivo atual -->
-    <section id="grid" class="grid" aria-live="polite">
+<header class="header" role="banner">
+<div class="header-inner">
+<div class="brand-row">
+<div class="logo">
+<svg aria-hidden="true" fill="none" height="22" viewbox="0 0 24 24" width="22">
+<path d="M3 12a9 9 0 1018 0 9 9 0 10-18 0Z" stroke="currentColor" stroke-width="2"></path>
+<path d="M8 12l3 3 5-6" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+<span>LISTA DE PREÇO MANTECORP</span>
+</div>
+<span class="badge" id="updatedAt">Atualizado agora</span>
+</div>
+<p class="subtitle">Catálogo otimizado para mobile · modo claro/escuro · filtros rápidos · <span class="kbd" id="counter">0/0 itens</span></p>
+<div class="search-wrap">
+<svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24">
+<path d="M21 21l-4.3-4.3m1.8-5.2a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+<input autocomplete="off" class="search" id="search" inputmode="search" placeholder="Buscar por produto ou apresentação..."/>
+<button class="clear-btn" id="clearBtn" type="button">Limpar</button>
+</div>
+<div aria-label="Filtros rápidos" class="chips" id="chips"></div>
+<div aria-label="Cores do tema" class="chips" id="themeChips"><button class="chip" data-theme="laranja">Laranja</button><button class="chip" data-theme="azul">Azul</button><button class="chip" data-theme="verde">Verde</button><button class="chip" data-theme="branco">Branco</button><button class="chip" data-theme="preto">Preto</button></div>
+<div aria-label="Simulador de descontos" class="discounts" role="region">
+<div aria-live="polite" class="discount-bar">
+<span class="disc-label">% de desconto PF (simulação):</span>
+<div class="disc-controls">
+<button aria-label="Diminuir desconto PF" class="btn" id="minusPF" type="button">−</button>
+<div class="disc-value"><span id="discPF">0</span>%</div>
+<button aria-label="Aumentar desconto PF" class="btn" id="plusPF" type="button">+</button>
+</div>
+</div>
+<div aria-live="polite" class="discount-bar">
+<span class="disc-label">% de desconto PMC (simulação):</span>
+<div class="disc-controls">
+<button aria-label="Diminuir desconto PMC" class="btn" id="minusPMC" type="button">−</button>
+<div class="disc-value"><span id="discPMC">0</span>%</div>
+<button aria-label="Aumentar desconto PMC" class="btn" id="plusPMC" type="button">+</button>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main class="container">
+<!-- IMPORTANTE: cole aqui os <article class="card"> existentes do seu arquivo atual -->
+<section aria-live="polite" class="grid" id="grid">
 <article class="card" data-prod="ALEKTOS">
-        <div class="card-head">
-            <h3 class="prod">ALEKTOS</h3>
-        </div>
-        <p class="apres">20mg Comprimidos 20un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="72.1">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 72,10</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 72,10</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="96.72">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 96,72</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 96,72</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALEKTOS</h3>
+</div>
+<p class="apres">20mg Comprimidos 20un</p>
+<div class="prices">
+<div class="price pf" data-pf="55,61">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 72,10</span>
+</div>
+<span class="value" data-kind="pf">R$ 55,61</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="74,60">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 96,72</span>
+</div>
+<span class="value" data-kind="pmc">R$ 74,60</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ALEKTOS">
-        <div class="card-head">
-            <h3 class="prod">ALEKTOS</h3>
-        </div>
-        <p class="apres">20mg Comprimidos 30un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="108.27">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 108,27</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 108,27</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="145.24">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 145,24</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 145,24</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALEKTOS</h3>
+</div>
+<p class="apres">20mg Comprimidos 30un</p>
+<div class="prices">
+<div class="price pf" data-pf="105,89">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 108,27</span>
+</div>
+<span class="value" data-kind="pf">R$ 105,89</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="142,05">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 145,24</span>
+</div>
+<span class="value" data-kind="pmc">R$ 142,05</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ALEKTOS DERM">
-        <div class="card-head">
-            <h3 class="prod">ALEKTOS DERM</h3>
-        </div>
-        <p class="apres">Loção Hidratante 200mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">—</span>
-                </div>
-                <span class="value" data-kind="pf">—</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="109.29">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 109,29</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 109,29</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALEKTOS DERM</h3>
+</div>
+<p class="apres">Loção Hidratante 200mL</p>
+<div class="prices">
+<div class="price pf" data-pf="81,81">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">—</span>
+</div>
+<span class="value" data-kind="pf">R$ 81,81</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="109,29">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 109,29</span>
+</div>
+<span class="value" data-kind="pmc">R$ 109,29</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ALEKTOS DERM">
-        <div class="card-head">
-            <h3 class="prod">ALEKTOS DERM</h3>
-        </div>
-        <p class="apres">Loção Hidratante 450mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">—</span>
-                </div>
-                <span class="value" data-kind="pf">—</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="154.71">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 154,71</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 154,71</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALEKTOS DERM</h3>
+</div>
+<p class="apres">Loção Hidratante 450mL</p>
+<div class="prices">
+<div class="price pf" data-pf="112,91">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">—</span>
+</div>
+<span class="value" data-kind="pf">R$ 112,91</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="154,71">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 154,71</span>
+</div>
+<span class="value" data-kind="pmc">R$ 154,71</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ALEKTOS PED">
-        <div class="card-head">
-            <h3 class="prod">ALEKTOS PED</h3>
-        </div>
-        <p class="apres">2,5mg/mL Solução Oral 120mL + Copo</p>
-        <div class="prices">
-            <div class="price pf" data-pf="67.62">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 67,62</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 67,62</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="90.71">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 90,71</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 90,71</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALEKTOS PED</h3>
+</div>
+<p class="apres">2,5mg/mL Solução Oral 120mL + Copo</p>
+<div class="prices">
+<div class="price pf" data-pf="67.62">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 67,62</span>
+</div>
+<span class="value" data-kind="pf">R$ 67,62</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="90.71">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 90,71</span>
+</div>
+<span class="value" data-kind="pmc">R$ 90,71</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ALIVIUM">
-        <div class="card-head">
-            <h3 class="prod">ALIVIUM</h3>
-        </div>
-        <p class="apres">600mg Cápsula Líquida 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="36.05">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 36,05</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 36,05</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="49.84">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 49,84</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 49,84</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALIVIUM</h3>
+</div>
+<p class="apres">600mg Cápsula Líquida 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="36.05">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 36,05</span>
+</div>
+<span class="value" data-kind="pf">R$ 36,05</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="49.84">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 49,84</span>
+</div>
+<span class="value" data-kind="pmc">R$ 49,84</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ALIVIUM">
-        <div class="card-head">
-            <h3 class="prod">ALIVIUM</h3>
-        </div>
-        <p class="apres">Infantil 100mg/mL Suspensão 20mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="36.83">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 36,83</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 36,83</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="49.41">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 49,41</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 49,41</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALIVIUM</h3>
+</div>
+<p class="apres">Infantil 100mg/mL Suspensão 20mL</p>
+<div class="prices">
+<div class="price pf" data-pf="36.83">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 36,83</span>
+</div>
+<span class="value" data-kind="pf">R$ 36,83</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="49.41">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 49,41</span>
+</div>
+<span class="value" data-kind="pmc">R$ 49,41</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ALIVIUM">
-        <div class="card-head">
-            <h3 class="prod">ALIVIUM</h3>
-        </div>
-        <p class="apres">GC 200mg/mL Gotas 20mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="67.72">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 67,72</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 67,72</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="93.62">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 93,62</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 93,62</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALIVIUM</h3>
+</div>
+<p class="apres">GC 200mg/mL Gotas 20mL</p>
+<div class="prices">
+<div class="price pf" data-pf="45,13">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 67,72</span>
+</div>
+<span class="value" data-kind="pf">R$ 45,13</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="62,39">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 93,62</span>
+</div>
+<span class="value" data-kind="pmc">R$ 62,39</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ALIVIUM">
-        <div class="card-head">
-            <h3 class="prod">ALIVIUM</h3>
-        </div>
-        <p class="apres">400mg Cápsula Líquida 8un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="19.46">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 19,46</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 19,46</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="26.1">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 26,10</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 26,10</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALIVIUM</h3>
+</div>
+<p class="apres">400mg Cápsula Líquida 8un</p>
+<div class="prices">
+<div class="price pf" data-pf="19.46">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 19,46</span>
+</div>
+<span class="value" data-kind="pf">R$ 19,46</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="26.1">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 26,10</span>
+</div>
+<span class="value" data-kind="pmc">R$ 26,10</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ALIVIUM">
-        <div class="card-head">
-            <h3 class="prod">ALIVIUM</h3>
-        </div>
-        <p class="apres">400mg Cápsula Líquida 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="23.63">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 23,63</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 23,63</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="31.7">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 31,70</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 31,70</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALIVIUM</h3>
+</div>
+<p class="apres">400mg Cápsula Líquida 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="23.63">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 23,63</span>
+</div>
+<span class="value" data-kind="pf">R$ 23,63</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="31.7">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 31,70</span>
+</div>
+<span class="value" data-kind="pmc">R$ 31,70</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ALIVIUM">
-        <div class="card-head">
-            <h3 class="prod">ALIVIUM</h3>
-        </div>
-        <p class="apres">400mg Cápsula Líquida 20un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="43.15">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 43,15</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 43,15</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="57.88">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 57,88</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 57,88</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ALIVIUM</h3>
+</div>
+<p class="apres">400mg Cápsula Líquida 20un</p>
+<div class="prices">
+<div class="price pf" data-pf="43.15">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 43,15</span>
+</div>
+<span class="value" data-kind="pf">R$ 43,15</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="57.88">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 57,88</span>
+</div>
+<span class="value" data-kind="pmc">R$ 57,88</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="AMMY">
-        <div class="card-head">
-            <h3 class="prod">AMMY</h3>
-        </div>
-        <p class="apres">4mg Comprimidos 28un (24+4)</p>
-        <div class="prices">
-            <div class="price pf" data-pf="97.51">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 97,51</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 97,51</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="130.81">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 130,81</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 130,81</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">AMMY</h3>
+</div>
+<p class="apres">4mg Comprimidos 28un (24+4)</p>
+<div class="prices">
+<div class="price pf" data-pf="97.51">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 97,51</span>
+</div>
+<span class="value" data-kind="pf">R$ 97,51</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="130.81">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 130,81</span>
+</div>
+<span class="value" data-kind="pmc">R$ 130,81</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="AMOME">
-        <div class="card-head">
-            <h3 class="prod">AMOME</h3>
-        </div>
-        <p class="apres">50mcg Spray 60 Acionamentos</p>
-        <div class="prices">
-            <div class="price pf" data-pf="48.8">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 48,80</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 48,80</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="67.46">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 67,46</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 67,46</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">AMOME</h3>
+</div>
+<p class="apres">50mcg Spray 60 Acionamentos</p>
+<div class="prices">
+<div class="price pf" data-pf="37,56">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 48,80</span>
+</div>
+<span class="value" data-kind="pf">R$ 37,56</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="51,92">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 67,46</span>
+</div>
+<span class="value" data-kind="pmc">R$ 51,92</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="AMOME">
-        <div class="card-head">
-            <h3 class="prod">AMOME</h3>
-        </div>
-        <p class="apres">50mcg Spray 120 Acionamentos</p>
-        <div class="prices">
-            <div class="price pf" data-pf="92.66">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 92,66</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 92,66</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="128.1">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 128,10</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 128,10</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">AMOME</h3>
+</div>
+<p class="apres">50mcg Spray 120 Acionamentos</p>
+<div class="prices">
+<div class="price pf" data-pf="52,32">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 92,66</span>
+</div>
+<span class="value" data-kind="pf">R$ 52,32</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="72,33">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 128,10</span>
+</div>
+<span class="value" data-kind="pmc">R$ 72,33</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="CELESTAMINE">
-        <div class="card-head">
-            <h3 class="prod">CELESTAMINE</h3>
-        </div>
-        <p class="apres">Xarope 120mL + Copo Dosador</p>
-        <div class="prices">
-            <div class="price pf" data-pf="52.63">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 52,63</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 52,63</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="70.6">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 70,60</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 70,60</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">CELESTAMINE</h3>
+</div>
+<p class="apres">Xarope 120mL + Copo Dosador</p>
+<div class="prices">
+<div class="price pf" data-pf="52.63">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 52,63</span>
+</div>
+<span class="value" data-kind="pf">R$ 52,63</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="70.6">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 70,60</span>
+</div>
+<span class="value" data-kind="pmc">R$ 70,60</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="CELESTAMINE">
-        <div class="card-head">
-            <h3 class="prod">CELESTAMINE</h3>
-        </div>
-        <p class="apres">Gotas 20mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="43.87">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 43,87</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 43,87</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="58.85">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 58,85</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 58,85</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">CELESTAMINE</h3>
+</div>
+<p class="apres">Gotas 20mL</p>
+<div class="prices">
+<div class="price pf" data-pf="43.87">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 43,87</span>
+</div>
+<span class="value" data-kind="pf">R$ 43,87</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="58.85">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 58,85</span>
+</div>
+<span class="value" data-kind="pmc">R$ 58,85</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="DESCON">
-        <div class="card-head">
-            <h3 class="prod">DESCON</h3>
-        </div>
-        <p class="apres">Gotas 20mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="11.0">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 11,00</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 11,00</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="14.76">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 14,76</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 14,76</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">DESCON</h3>
+</div>
+<p class="apres">Gotas 20mL</p>
+<div class="prices">
+<div class="price pf" data-pf="11.0">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 11,00</span>
+</div>
+<span class="value" data-kind="pf">R$ 11,00</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="14.76">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 14,76</span>
+</div>
+<span class="value" data-kind="pmc">R$ 14,76</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="DESCON">
-        <div class="card-head">
-            <h3 class="prod">DESCON</h3>
-        </div>
-        <p class="apres">Xarope 120mL + Copo Dosador</p>
-        <div class="prices">
-            <div class="price pf" data-pf="16.2">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 16,20</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 16,20</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="21.73">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 21,73</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 21,73</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">DESCON</h3>
+</div>
+<p class="apres">Xarope 120mL + Copo Dosador</p>
+<div class="prices">
+<div class="price pf" data-pf="16.2">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 16,20</span>
+</div>
+<span class="value" data-kind="pf">R$ 16,20</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="21.73">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 21,73</span>
+</div>
+<span class="value" data-kind="pmc">R$ 21,73</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="DESCON">
-        <div class="card-head">
-            <h3 class="prod">DESCON</h3>
-        </div>
-        <p class="apres">Comprimidos 12un (Liberação Prolongada)</p>
-        <div class="prices">
-            <div class="price pf" data-pf="20.37">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 20,37</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 20,37</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="27.33">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 27,33</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 27,33</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">DESCON</h3>
+</div>
+<p class="apres">Comprimidos 12un (Liberação Prolongada)</p>
+<div class="prices">
+<div class="price pf" data-pf="20.37">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 20,37</span>
+</div>
+<span class="value" data-kind="pf">R$ 20,37</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="27.33">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 27,33</span>
+</div>
+<span class="value" data-kind="pmc">R$ 27,33</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="DIPROSPAN">
-        <div class="card-head">
-            <h3 class="prod">DIPROSPAN</h3>
-        </div>
-        <p class="apres">1mL Ampola + Seringa</p>
-        <div class="prices">
-            <div class="price pf" data-pf="36.6">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 36,60</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 36,60</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="50.6">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 50,60</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 50,60</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">DIPROSPAN</h3>
+</div>
+<p class="apres">1mL Ampola + Seringa</p>
+<div class="prices">
+<div class="price pf" data-pf="36.6">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 36,60</span>
+</div>
+<span class="value" data-kind="pf">R$ 36,60</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="50.6">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 50,60</span>
+</div>
+<span class="value" data-kind="pmc">R$ 50,60</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="DIPROSPAN">
-        <div class="card-head">
-            <h3 class="prod">DIPROSPAN</h3>
-        </div>
-        <p class="apres">1mL Seringa Preenchida Hypak</p>
-        <div class="prices">
-            <div class="price pf" data-pf="42.22">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 42,22</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 42,22</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="58.37">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 58,37</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 58,37</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">DIPROSPAN</h3>
+</div>
+<p class="apres">1mL Seringa Preenchida Hypak</p>
+<div class="prices">
+<div class="price pf" data-pf="42.22">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 42,22</span>
+</div>
+<span class="value" data-kind="pf">R$ 42,22</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="58.37">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 58,37</span>
+</div>
+<span class="value" data-kind="pmc">R$ 58,37</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="DIPROSPAN">
-        <div class="card-head">
-            <h3 class="prod">DIPROSPAN</h3>
-        </div>
-        <p class="apres">1mL Caixa com 6 Ampolas</p>
-        <div class="prices">
-            <div class="price pf" data-pf="236.43">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 236,43</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 236,43</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="326.85">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 326,85</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 326,85</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">DIPROSPAN</h3>
+</div>
+<p class="apres">1mL Caixa com 6 Ampolas</p>
+<div class="prices">
+<div class="price pf" data-pf="180,33">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 236,43</span>
+</div>
+<span class="value" data-kind="pf">R$ 180,33</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="249,30">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 326,85</span>
+</div>
+<span class="value" data-kind="pmc">R$ 249,30</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="DRAMIN">
-        <div class="card-head">
-            <h3 class="prod">DRAMIN</h3>
-        </div>
-        <p class="apres">25mg Cápsula Mole 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="27.48">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 27,48</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 27,48</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="36.86">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 36,86</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 36,86</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">DRAMIN</h3>
+</div>
+<p class="apres">25mg Cápsula Mole 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="27.48">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 27,48</span>
+</div>
+<span class="value" data-kind="pf">R$ 27,48</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="36.86">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 36,86</span>
+</div>
+<span class="value" data-kind="pmc">R$ 36,86</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="DRAMIN">
-        <div class="card-head">
-            <h3 class="prod">DRAMIN</h3>
-        </div>
-        <p class="apres">50mg Cápsula Mole 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="47.77">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 47,77</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 47,77</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="64.08">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 64,08</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 64,08</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">DRAMIN</h3>
+</div>
+<p class="apres">50mg Cápsula Mole 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="47.77">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 47,77</span>
+</div>
+<span class="value" data-kind="pf">R$ 47,77</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="64.08">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 64,08</span>
+</div>
+<span class="value" data-kind="pmc">R$ 64,08</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="DRAMIN B6">
-        <div class="card-head">
-            <h3 class="prod">DRAMIN B6</h3>
-        </div>
-        <p class="apres">Comprimido Revestido 30un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="19.02">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 19,02</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 19,02</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="25.51">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 25,51</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 25,51</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">DRAMIN B6</h3>
+</div>
+<p class="apres">Comprimido Revestido 30un</p>
+<div class="prices">
+<div class="price pf" data-pf="19.02">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 19,02</span>
+</div>
+<span class="value" data-kind="pf">R$ 19,02</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="25.51">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 25,51</span>
+</div>
+<span class="value" data-kind="pmc">R$ 25,51</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="DRAMIN B6">
-        <div class="card-head">
-            <h3 class="prod">DRAMIN B6</h3>
-        </div>
-        <p class="apres">Gotas 30mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="18.15">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 18,15</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 18,15</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="24.35">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 24,35</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 24,35</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">DRAMIN B6</h3>
+</div>
+<p class="apres">Gotas 30mL</p>
+<div class="prices">
+<div class="price pf" data-pf="18.15">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 18,15</span>
+</div>
+<span class="value" data-kind="pf">R$ 18,15</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="24.35">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 24,35</span>
+</div>
+<span class="value" data-kind="pmc">R$ 24,35</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ECOXE">
-        <div class="card-head">
-            <h3 class="prod">ECOXE</h3>
-        </div>
-        <p class="apres">60mg Comprimidos 7un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="55.51">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 55,51</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 55,51</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="76.74">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 76,74</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 76,74</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ECOXE</h3>
+</div>
+<p class="apres">60mg Comprimidos 7un</p>
+<div class="prices">
+<div class="price pf" data-pf="48,83">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 55,51</span>
+</div>
+<span class="value" data-kind="pf">R$ 48,83</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="67,50">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 76,74</span>
+</div>
+<span class="value" data-kind="pmc">R$ 67,50</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ECOXE">
-        <div class="card-head">
-            <h3 class="prod">ECOXE</h3>
-        </div>
-        <p class="apres">60mg Comprimidos 14un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="111.04">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 111,04</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 111,04</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="153.51">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 153,51</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 153,51</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ECOXE</h3>
+</div>
+<p class="apres">60mg Comprimidos 14un</p>
+<div class="prices">
+<div class="price pf" data-pf="97,35">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 111,04</span>
+</div>
+<span class="value" data-kind="pf">R$ 97,35</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="134,58">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 153,51</span>
+</div>
+<span class="value" data-kind="pmc">R$ 134,58</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ECOXE">
-        <div class="card-head">
-            <h3 class="prod">ECOXE</h3>
-        </div>
-        <p class="apres">90mg Comprimidos 7un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="61.98">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 61,98</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 61,98</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="85.68">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 85,68</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 85,68</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ECOXE</h3>
+</div>
+<p class="apres">90mg Comprimidos 7un</p>
+<div class="prices">
+<div class="price pf" data-pf="54,83">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 61,98</span>
+</div>
+<span class="value" data-kind="pf">R$ 54,83</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="75,80">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 85,68</span>
+</div>
+<span class="value" data-kind="pmc">R$ 75,80</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ECOXE">
-        <div class="card-head">
-            <h3 class="prod">ECOXE</h3>
-        </div>
-        <p class="apres">90mg Comprimidos 14un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="123.96">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 123,96</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 123,96</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="171.37">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 171,37</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 171,37</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ECOXE</h3>
+</div>
+<p class="apres">90mg Comprimidos 14un</p>
+<div class="prices">
+<div class="price pf" data-pf="108,51">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 123,96</span>
+</div>
+<span class="value" data-kind="pf">R$ 108,51</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="150,01">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 171,37</span>
+</div>
+<span class="value" data-kind="pmc">R$ 150,01</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ESOL XR">
-        <div class="card-head">
-            <h3 class="prod">ESOL XR</h3>
-        </div>
-        <p class="apres">20mg Cápsulas Duras 28un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="130.68">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 130,68</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 130,68</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="180.66">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 180,66</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 180,66</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ESOL XR</h3>
+</div>
+<p class="apres">20mg Cápsulas Duras 28un</p>
+<div class="prices">
+<div class="price pf" data-pf="55,21">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 130,68</span>
+</div>
+<span class="value" data-kind="pf">R$ 55,21</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="76,32">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 180,66</span>
+</div>
+<span class="value" data-kind="pmc">R$ 76,32</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ESOL XR">
-        <div class="card-head">
-            <h3 class="prod">ESOL XR</h3>
-        </div>
-        <p class="apres">40mg Cápsulas Duras 28un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="273.99">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 273,99</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 273,99</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="378.78">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 378,78</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 378,78</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ESOL XR</h3>
+</div>
+<p class="apres">40mg Cápsulas Duras 28un</p>
+<div class="prices">
+<div class="price pf" data-pf="110,46">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 273,99</span>
+</div>
+<span class="value" data-kind="pf">R$ 110,46</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="152,70">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 378,78</span>
+</div>
+<span class="value" data-kind="pmc">R$ 152,70</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="KELAC">
-        <div class="card-head">
-            <h3 class="prod">KELAC</h3>
-        </div>
-        <p class="apres">10mg Comprimidos 4un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="15.38">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 15,38</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 15,38</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="21.26">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 21,26</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 21,26</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">KELAC</h3>
+</div>
+<p class="apres">10mg Comprimidos 4un</p>
+<div class="prices">
+<div class="price pf" data-pf="15.38">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 15,38</span>
+</div>
+<span class="value" data-kind="pf">R$ 15,38</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="21.26">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 21,26</span>
+</div>
+<span class="value" data-kind="pmc">R$ 21,26</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="KELAC">
-        <div class="card-head">
-            <h3 class="prod">KELAC</h3>
-        </div>
-        <p class="apres">10mg Comprimidos 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="38.41">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 38,41</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 38,41</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="53.1">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 53,10</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 53,10</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">KELAC</h3>
+</div>
+<p class="apres">10mg Comprimidos 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="26,54">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 38,41</span>
+</div>
+<span class="value" data-kind="pf">R$ 26,54</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="36,69">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 53,10</span>
+</div>
+<span class="value" data-kind="pmc">R$ 36,69</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="KELAC">
-        <div class="card-head">
-            <h3 class="prod">KELAC</h3>
-        </div>
-        <p class="apres">10mg Comprimidos 20un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="76.82">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 76,82</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 76,82</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="106.2">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 106,20</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 106,20</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">KELAC</h3>
+</div>
+<p class="apres">10mg Comprimidos 20un</p>
+<div class="prices">
+<div class="price pf" data-pf="36,67">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 76,82</span>
+</div>
+<span class="value" data-kind="pf">R$ 36,67</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="50,69">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 106,20</span>
+</div>
+<span class="value" data-kind="pmc">R$ 50,69</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="LISADOR">
-        <div class="card-head">
-            <h3 class="prod">LISADOR</h3>
-        </div>
-        <p class="apres">Comprimidos 16un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="35.46">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 35,46</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 35,46</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="47.57">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 47,57</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 47,57</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">LISADOR</h3>
+</div>
+<p class="apres">Comprimidos 16un</p>
+<div class="prices">
+<div class="price pf" data-pf="35.46">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 35,46</span>
+</div>
+<span class="value" data-kind="pf">R$ 35,46</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="47.57">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 47,57</span>
+</div>
+<span class="value" data-kind="pmc">R$ 47,57</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="LISADOR">
-        <div class="card-head">
-            <h3 class="prod">LISADOR</h3>
-        </div>
-        <p class="apres">Comprimidos 24un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="47.89">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 47,89</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 47,89</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="64.24">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 64,24</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 64,24</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">LISADOR</h3>
+</div>
+<p class="apres">Comprimidos 24un</p>
+<div class="prices">
+<div class="price pf" data-pf="47.89">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 47,89</span>
+</div>
+<span class="value" data-kind="pf">R$ 47,89</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="64.24">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 64,24</span>
+</div>
+<span class="value" data-kind="pmc">R$ 64,24</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="LISADOR CÓLICA">
-        <div class="card-head">
-            <h3 class="prod">LISADOR CÓLICA</h3>
-        </div>
-        <p class="apres">Comprimidos 20un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="19.85">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 19,85</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 19,85</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="26.63">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 26,63</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 26,63</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">LISADOR CÓLICA</h3>
+</div>
+<p class="apres">Comprimidos 20un</p>
+<div class="prices">
+<div class="price pf" data-pf="19.85">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 19,85</span>
+</div>
+<span class="value" data-kind="pf">R$ 19,85</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="26.63">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 26,63</span>
+</div>
+<span class="value" data-kind="pmc">R$ 26,63</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="LISADOR DIP">
-        <div class="card-head">
-            <h3 class="prod">LISADOR DIP</h3>
-        </div>
-        <p class="apres">1g Comprimidos 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="18.84">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 18,84</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 18,84</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="25.27">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 25,27</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 25,27</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">LISADOR DIP</h3>
+</div>
+<p class="apres">1g Comprimidos 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="18.84">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 18,84</span>
+</div>
+<span class="value" data-kind="pf">R$ 18,84</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="25.27">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 25,27</span>
+</div>
+<span class="value" data-kind="pmc">R$ 25,27</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="LISADOR DIP">
-        <div class="card-head">
-            <h3 class="prod">LISADOR DIP</h3>
-        </div>
-        <p class="apres">Gotas 20mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="21.09">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 21,09</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 21,09</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="28.29">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 28,29</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 28,29</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">LISADOR DIP</h3>
+</div>
+<p class="apres">Gotas 20mL</p>
+<div class="prices">
+<div class="price pf" data-pf="21.09">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 21,09</span>
+</div>
+<span class="value" data-kind="pf">R$ 21,09</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="28.29">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 28,29</span>
+</div>
+<span class="value" data-kind="pmc">R$ 28,29</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="LISADOR MUSCULAR">
-        <div class="card-head">
-            <h3 class="prod">LISADOR MUSCULAR</h3>
-        </div>
-        <p class="apres">Comprimidos 4un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="5.98">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 5,98</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 5,98</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="8.02">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 8,02</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 8,02</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">LISADOR MUSCULAR</h3>
+</div>
+<p class="apres">Comprimidos 4un</p>
+<div class="prices">
+<div class="price pf" data-pf="5.98">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 5,98</span>
+</div>
+<span class="value" data-kind="pf">R$ 5,98</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="8.02">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 8,02</span>
+</div>
+<span class="value" data-kind="pmc">R$ 8,02</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="LISADOR MUSCULAR">
-        <div class="card-head">
-            <h3 class="prod">LISADOR MUSCULAR</h3>
-        </div>
-        <p class="apres">Comprimidos 16un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="21.09">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 21,09</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 21,09</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="28.29">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 28,29</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 28,29</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">LISADOR MUSCULAR</h3>
+</div>
+<p class="apres">Comprimidos 16un</p>
+<div class="prices">
+<div class="price pf" data-pf="21.09">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 21,09</span>
+</div>
+<span class="value" data-kind="pf">R$ 21,09</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="28.29">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 28,29</span>
+</div>
+<span class="value" data-kind="pmc">R$ 28,29</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="MAXSULID">
-        <div class="card-head">
-            <h3 class="prod">MAXSULID</h3>
-        </div>
-        <p class="apres">400mg Comprimidos 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="36.9">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 36,90</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 36,90</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="51.01">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 51,01</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 51,01</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">MAXSULID</h3>
+</div>
+<p class="apres">400mg Comprimidos 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="36.9">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 36,90</span>
+</div>
+<span class="value" data-kind="pf">R$ 36,90</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="51.01">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 51,01</span>
+</div>
+<span class="value" data-kind="pmc">R$ 51,01</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="MAXSULID">
-        <div class="card-head">
-            <h3 class="prod">MAXSULID</h3>
-        </div>
-        <p class="apres">400mg Comprimidos 30un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="110.57">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 110,57</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 110,57</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="152.86">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 152,86</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 152,86</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">MAXSULID</h3>
+</div>
+<p class="apres">400mg Comprimidos 30un</p>
+<div class="prices">
+<div class="price pf" data-pf="88,57">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 110,57</span>
+</div>
+<span class="value" data-kind="pf">R$ 88,57</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="122,44">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 152,86</span>
+</div>
+<span class="value" data-kind="pmc">R$ 122,44</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="NOVOTRAM">
-        <div class="card-head">
-            <h3 class="prod">NOVOTRAM</h3>
-        </div>
-        <p class="apres">50mg Cápsula 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="47.56">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 47,56</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 47,56</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="65.75">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 65,75</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 65,75</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">NOVOTRAM</h3>
+</div>
+<p class="apres">50mg Cápsula 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="47.56">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 47,56</span>
+</div>
+<span class="value" data-kind="pf">R$ 47,56</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="65.75">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 65,75</span>
+</div>
+<span class="value" data-kind="pmc">R$ 65,75</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="NOVOTRAM">
-        <div class="card-head">
-            <h3 class="prod">NOVOTRAM</h3>
-        </div>
-        <p class="apres">50mg Cápsula 20un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="95.12">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 95,12</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 95,12</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="131.5">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 131,50</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 131,50</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">NOVOTRAM</h3>
+</div>
+<p class="apres">50mg Cápsula 20un</p>
+<div class="prices">
+<div class="price pf" data-pf="95.12">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 95,12</span>
+</div>
+<span class="value" data-kind="pf">R$ 95,12</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="131.5">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 131,50</span>
+</div>
+<span class="value" data-kind="pmc">R$ 131,50</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="NOVOTRAM">
-        <div class="card-head">
-            <h3 class="prod">NOVOTRAM</h3>
-        </div>
-        <p class="apres">Gotas 100mg/mL 10mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="82.78">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 82,78</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 82,78</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="114.44">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 114,44</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 114,44</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">NOVOTRAM</h3>
+</div>
+<p class="apres">Gotas 100mg/mL 10mL</p>
+<div class="prices">
+<div class="price pf" data-pf="82.78">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 82,78</span>
+</div>
+<span class="value" data-kind="pf">R$ 82,78</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="114.44">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 114,44</span>
+</div>
+<span class="value" data-kind="pmc">R$ 114,44</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="NOVOTRAM PAR">
-        <div class="card-head">
-            <h3 class="prod">NOVOTRAM PAR</h3>
-        </div>
-        <p class="apres">37,5mg+325mg Comprimidos 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="41.09">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 41,09</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 41,09</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="55.12">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 55,12</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 55,12</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">NOVOTRAM PAR</h3>
+</div>
+<p class="apres">37,5mg+325mg Comprimidos 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="28,16">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 41,09</span>
+</div>
+<span class="value" data-kind="pf">R$ 28,16</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="37,78">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 55,12</span>
+</div>
+<span class="value" data-kind="pmc">R$ 37,78</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="NOVOTRAM PAR">
-        <div class="card-head">
-            <h3 class="prod">NOVOTRAM PAR</h3>
-        </div>
-        <p class="apres">37,5mg+325mg Comprimidos 20un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="82.21">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 82,21</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 82,21</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="110.28">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 110,28</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 110,28</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">NOVOTRAM PAR</h3>
+</div>
+<p class="apres">37,5mg+325mg Comprimidos 20un</p>
+<div class="prices">
+<div class="price pf" data-pf="49,10">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 82,21</span>
+</div>
+<span class="value" data-kind="pf">R$ 49,10</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="65,87">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 110,28</span>
+</div>
+<span class="value" data-kind="pmc">R$ 65,87</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ONDIF">
-        <div class="card-head">
-            <h3 class="prod">ONDIF</h3>
-        </div>
-        <p class="apres">4mg Filme Orodispersível 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="49.48">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 49,48</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 49,48</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="66.38">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 66,38</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 66,38</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ONDIF</h3>
+</div>
+<p class="apres">4mg Filme Orodispersível 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="49.48">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 49,48</span>
+</div>
+<span class="value" data-kind="pf">R$ 49,48</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="66.38">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 66,38</span>
+</div>
+<span class="value" data-kind="pmc">R$ 66,38</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="ONDIF">
-        <div class="card-head">
-            <h3 class="prod">ONDIF</h3>
-        </div>
-        <p class="apres">8mg Filme Orodispersível 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="78.7">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 78,70</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 78,70</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="105.57">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 105,57</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 105,57</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">ONDIF</h3>
+</div>
+<p class="apres">8mg Filme Orodispersível 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="78.7">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 78,70</span>
+</div>
+<span class="value" data-kind="pf">R$ 78,70</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="105.57">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 105,57</span>
+</div>
+<span class="value" data-kind="pmc">R$ 105,57</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="PRATIUM">
-        <div class="card-head">
-            <h3 class="prod">PRATIUM</h3>
-        </div>
-        <p class="apres">140mg/mL Gotas 15mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="28.32">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 28,32</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 28,32</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="37.99">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 37,99</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 37,99</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">PRATIUM</h3>
+</div>
+<p class="apres">140mg/mL Gotas 15mL</p>
+<div class="prices">
+<div class="price pf" data-pf="28.32">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 28,32</span>
+</div>
+<span class="value" data-kind="pf">R$ 28,32</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="37.99">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 37,99</span>
+</div>
+<span class="value" data-kind="pmc">R$ 37,99</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="PREDSIM">
-        <div class="card-head">
-            <h3 class="prod">PREDSIM</h3>
-        </div>
-        <p class="apres">Gotas 11mg/mL 20mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="33.63">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 33,63</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 33,63</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="46.49">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 46,49</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 46,49</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">PREDSIM</h3>
+</div>
+<p class="apres">Gotas 11mg/mL 20mL</p>
+<div class="prices">
+<div class="price pf" data-pf="33.63">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 33,63</span>
+</div>
+<span class="value" data-kind="pf">R$ 33,63</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="46.49">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 46,49</span>
+</div>
+<span class="value" data-kind="pmc">R$ 46,49</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="PREDSIM">
-        <div class="card-head">
-            <h3 class="prod">PREDSIM</h3>
-        </div>
-        <p class="apres">Solução 3mg/mL 100mL + Seringa</p>
-        <div class="prices">
-            <div class="price pf" data-pf="47.05">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 47,05</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 47,05</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="65.04">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 65,04</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 65,04</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">PREDSIM</h3>
+</div>
+<p class="apres">Solução 3mg/mL 100mL + Seringa</p>
+<div class="prices">
+<div class="price pf" data-pf="45,32">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 47,05</span>
+</div>
+<span class="value" data-kind="pf">R$ 45,32</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="62,65">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 65,04</span>
+</div>
+<span class="value" data-kind="pmc">R$ 62,65</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="PREDSIM">
-        <div class="card-head">
-            <h3 class="prod">PREDSIM</h3>
-        </div>
-        <p class="apres">Comprimidos 5mg 20un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="20.09">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 20,09</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 20,09</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="27.77">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 27,77</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 27,77</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">PREDSIM</h3>
+</div>
+<p class="apres">Comprimidos 5mg 20un</p>
+<div class="prices">
+<div class="price pf" data-pf="20.09">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 20,09</span>
+</div>
+<span class="value" data-kind="pf">R$ 20,09</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="27.77">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 27,77</span>
+</div>
+<span class="value" data-kind="pmc">R$ 27,77</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="PREDSIM">
-        <div class="card-head">
-            <h3 class="prod">PREDSIM</h3>
-        </div>
-        <p class="apres">Comprimidos 10mg 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="17.74">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 17,74</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 17,74</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="24.52">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 24,52</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 24,52</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">PREDSIM</h3>
+</div>
+<p class="apres">Comprimidos 10mg 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="16,23">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 17,74</span>
+</div>
+<span class="value" data-kind="pf">R$ 16,23</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="22,44">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 24,52</span>
+</div>
+<span class="value" data-kind="pmc">R$ 22,44</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="PREDSIM">
-        <div class="card-head">
-            <h3 class="prod">PREDSIM</h3>
-        </div>
-        <p class="apres">Comprimidos 20mg 20un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="58.52">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 58,52</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 58,52</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="80.9">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 80,90</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 80,90</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">PREDSIM</h3>
+</div>
+<p class="apres">Comprimidos 20mg 20un</p>
+<div class="prices">
+<div class="price pf" data-pf="56,41">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 58,52</span>
+</div>
+<span class="value" data-kind="pf">R$ 56,41</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="77,98">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 80,90</span>
+</div>
+<span class="value" data-kind="pmc">R$ 77,98</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="PREDSIM">
-        <div class="card-head">
-            <h3 class="prod">PREDSIM</h3>
-        </div>
-        <p class="apres">Comprimidos 40mg 10un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="73.0">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 73,00</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 73,00</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="100.92">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 100,92</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 100,92</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">PREDSIM</h3>
+</div>
+<p class="apres">Comprimidos 40mg 10un</p>
+<div class="prices">
+<div class="price pf" data-pf="67,93">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 73,00</span>
+</div>
+<span class="value" data-kind="pf">R$ 67,93</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="93,91">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 100,92</span>
+</div>
+<span class="value" data-kind="pmc">R$ 93,91</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="QUADRIDERM">
-        <div class="card-head">
-            <h3 class="prod">QUADRIDERM</h3>
-        </div>
-        <p class="apres">Creme 20g</p>
-        <div class="prices">
-            <div class="price pf" data-pf="45.41">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 45,41</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 45,41</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="60.92">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 60,92</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 60,92</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">QUADRIDERM</h3>
+</div>
+<p class="apres">Creme 20g</p>
+<div class="prices">
+<div class="price pf" data-pf="45.41">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 45,41</span>
+</div>
+<span class="value" data-kind="pf">R$ 45,41</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="60.92">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 60,92</span>
+</div>
+<span class="value" data-kind="pmc">R$ 60,92</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="QUADRIDERM">
-        <div class="card-head">
-            <h3 class="prod">QUADRIDERM</h3>
-        </div>
-        <p class="apres">Pomada 20g</p>
-        <div class="prices">
-            <div class="price pf" data-pf="45.57">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 45,57</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 45,57</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="61.13">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 61,13</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 61,13</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">QUADRIDERM</h3>
+</div>
+<p class="apres">Pomada 20g</p>
+<div class="prices">
+<div class="price pf" data-pf="45.57">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 45,57</span>
+</div>
+<span class="value" data-kind="pf">R$ 45,57</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="61.13">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 61,13</span>
+</div>
+<span class="value" data-kind="pmc">R$ 61,13</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Alto Volume">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Alto Volume</h3>
-        </div>
-        <p class="apres">30 sachês + 1 Frasco aplicador de 250mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="68.79">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 68,79</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 68,79</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="84.99">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 84,99</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 84,99</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Alto Volume</h3>
+</div>
+<p class="apres">30 sachês + 1 Frasco aplicador de 250mL</p>
+<div class="prices">
+<div class="price pf" data-pf="71,29">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 68,79</span>
+</div>
+<span class="value" data-kind="pf">R$ 71,29</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="95,63">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 84,99</span>
+</div>
+<span class="value" data-kind="pmc">R$ 95,63</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Alto Volume Baby">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Alto Volume Baby</h3>
-        </div>
-        <p class="apres">15 sachês + 1 copo dosador de 60mL + 1 Seringa de 20mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="41.94">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 41,94</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 41,94</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="58.3">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 58,30</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 58,30</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Alto Volume Baby</h3>
+</div>
+<p class="apres">15 sachês + 1 copo dosador de 60mL + 1 Seringa de 20mL</p>
+<div class="prices">
+<div class="price pf" data-pf="41.94">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 41,94</span>
+</div>
+<span class="value" data-kind="pf">R$ 41,94</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="58.3">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 58,30</span>
+</div>
+<span class="value" data-kind="pmc">R$ 58,30</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Alto Volume Baby">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Alto Volume Baby</h3>
-        </div>
-        <p class="apres">Refil com 15 sachês</p>
-        <div class="prices">
-            <div class="price pf" data-pf="26.73">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 26,73</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 26,73</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="37.16">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 37,16</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 37,16</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Alto Volume Baby</h3>
+</div>
+<p class="apres">Refil com 15 sachês</p>
+<div class="prices">
+<div class="price pf" data-pf="26.73">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 26,73</span>
+</div>
+<span class="value" data-kind="pf">R$ 26,73</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="37.16">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 37,16</span>
+</div>
+<span class="value" data-kind="pmc">R$ 37,16</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Alto Volume Infantil">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Alto Volume Infantil</h3>
-        </div>
-        <p class="apres">15 sachês + 1 Frasco aplicador de 120mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="39.78">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 39,78</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 39,78</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="55.3">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 55,30</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 55,30</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Alto Volume Infantil</h3>
+</div>
+<p class="apres">15 sachês + 1 Frasco aplicador de 120mL</p>
+<div class="prices">
+<div class="price pf" data-pf="39.78">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 39,78</span>
+</div>
+<span class="value" data-kind="pf">R$ 39,78</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="55.3">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 55,30</span>
+</div>
+<span class="value" data-kind="pmc">R$ 55,30</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Alto Volume Infantil">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Alto Volume Infantil</h3>
-        </div>
-        <p class="apres">Refil com 15 sachês</p>
-        <div class="prices">
-            <div class="price pf" data-pf="25.09">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 25,09</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 25,09</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="33.83">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 33,83</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 33,83</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Alto Volume Infantil</h3>
+</div>
+<p class="apres">Refil com 15 sachês</p>
+<div class="prices">
+<div class="price pf" data-pf="25.09">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 25,09</span>
+</div>
+<span class="value" data-kind="pf">R$ 25,09</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="33.83">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 33,83</span>
+</div>
+<span class="value" data-kind="pmc">R$ 33,83</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Gotas">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Gotas</h3>
-        </div>
-        <p class="apres">30mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="16.28">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 16,28</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 16,28</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="20.79">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 20,79</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 20,79</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Gotas</h3>
+</div>
+<p class="apres">30mL</p>
+<div class="prices">
+<div class="price pf" data-pf="16.28">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 16,28</span>
+</div>
+<span class="value" data-kind="pf">R$ 16,28</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="20.79">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 20,79</span>
+</div>
+<span class="value" data-kind="pmc">R$ 20,79</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro JET">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro JET</h3>
-        </div>
-        <p class="apres">Frasco com 100mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="36.07">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 36,07</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 36,07</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="40.11">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 40,11</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 40,11</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro JET</h3>
+</div>
+<p class="apres">Frasco com 100mL</p>
+<div class="prices">
+<div class="price pf" data-pf="36.07">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 36,07</span>
+</div>
+<span class="value" data-kind="pf">R$ 36,07</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="40.11">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 40,11</span>
+</div>
+<span class="value" data-kind="pmc">R$ 40,11</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro JET Infantil">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro JET Infantil</h3>
-        </div>
-        <p class="apres">Frasco com 100mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="36.07">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 36,07</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 36,07</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="50.14">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 50,14</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 50,14</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro JET Infantil</h3>
+</div>
+<p class="apres">Frasco com 100mL</p>
+<div class="prices">
+<div class="price pf" data-pf="36.07">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 36,07</span>
+</div>
+<span class="value" data-kind="pf">R$ 36,07</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="50.14">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 50,14</span>
+</div>
+<span class="value" data-kind="pmc">R$ 50,14</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro JET XT Infantil">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro JET XT Infantil</h3>
-        </div>
-        <p class="apres">Frasco com 100mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="47.03">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 47,03</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 47,03</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="57.99">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 57,99</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 57,99</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro JET XT Infantil</h3>
+</div>
+<p class="apres">Frasco com 100mL</p>
+<div class="prices">
+<div class="price pf" data-pf="47.03">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 47,03</span>
+</div>
+<span class="value" data-kind="pf">R$ 47,03</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="57.99">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 57,99</span>
+</div>
+<span class="value" data-kind="pmc">R$ 57,99</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Spray">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Spray</h3>
-        </div>
-        <p class="apres">Spray nasal com 50mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="24.81">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 24,81</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 24,81</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="29.39">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 29,39</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 29,39</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Spray</h3>
+</div>
+<p class="apres">Spray nasal com 50mL</p>
+<div class="prices">
+<div class="price pf" data-pf="24.81">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 24,81</span>
+</div>
+<span class="value" data-kind="pf">R$ 24,81</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="29.39">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 29,39</span>
+</div>
+<span class="value" data-kind="pmc">R$ 29,39</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Spray 3%">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Spray 3%</h3>
-        </div>
-        <p class="apres">Spray nasal com 50mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="24.81">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 24,81</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 24,81</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="29.99">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 29,99</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 29,99</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Spray 3%</h3>
+</div>
+<p class="apres">Spray nasal com 50mL</p>
+<div class="prices">
+<div class="price pf" data-pf="24.81">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 24,81</span>
+</div>
+<span class="value" data-kind="pf">R$ 24,81</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="29.99">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 29,99</span>
+</div>
+<span class="value" data-kind="pmc">R$ 29,99</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Spray Infantil">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Spray Infantil</h3>
-        </div>
-        <p class="apres">Spray nasal com 50mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="25.55">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 25,55</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 25,55</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="29.99">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 29,99</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 29,99</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Spray Infantil</h3>
+</div>
+<p class="apres">Spray nasal com 50mL</p>
+<div class="prices">
+<div class="price pf" data-pf="25.55">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 25,55</span>
+</div>
+<span class="value" data-kind="pf">R$ 25,55</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="29.99">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 29,99</span>
+</div>
+<span class="value" data-kind="pmc">R$ 29,99</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Spray XT">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Spray XT</h3>
-        </div>
-        <p class="apres">Spray nasal com 50mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="26.58">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 26,58</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 26,58</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="36.57">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 36,57</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 36,57</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Spray XT</h3>
+</div>
+<p class="apres">Spray nasal com 50mL</p>
+<div class="prices">
+<div class="price pf" data-pf="26.58">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 26,58</span>
+</div>
+<span class="value" data-kind="pf">R$ 26,58</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="36.57">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 36,57</span>
+</div>
+<span class="value" data-kind="pmc">R$ 36,57</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Spray XT 3%">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Spray XT 3%</h3>
-        </div>
-        <p class="apres">Spray nasal com 50mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="27.68">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 27,68</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 27,68</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="38.09">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 38,09</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 38,09</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Spray XT 3%</h3>
+</div>
+<p class="apres">Spray nasal com 50mL</p>
+<div class="prices">
+<div class="price pf" data-pf="27.68">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 27,68</span>
+</div>
+<span class="value" data-kind="pf">R$ 27,68</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="38.09">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 38,09</span>
+</div>
+<span class="value" data-kind="pmc">R$ 38,09</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro Spray XT Infantil">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro Spray XT Infantil</h3>
-        </div>
-        <p class="apres">Spray nasal com 50mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="26.58">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 26,58</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 26,58</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="36.57">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 36,57</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 36,57</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro Spray XT Infantil</h3>
+</div>
+<p class="apres">Spray nasal com 50mL</p>
+<div class="prices">
+<div class="price pf" data-pf="26.58">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 26,58</span>
+</div>
+<span class="value" data-kind="pf">R$ 26,58</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="36.57">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 36,57</span>
+</div>
+<span class="value" data-kind="pmc">R$ 36,57</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="Rinosoro XT Jet">
-        <div class="card-head">
-            <h3 class="prod">Rinosoro XT Jet</h3>
-        </div>
-        <p class="apres">Frasco com 100mL</p>
-        <div class="prices">
-            <div class="price pf" data-pf="47.03">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 47,03</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 47,03</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="57.99">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 57,99</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 57,99</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">Rinosoro XT Jet</h3>
+</div>
+<p class="apres">Frasco com 100mL</p>
+<div class="prices">
+<div class="price pf" data-pf="47.03">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 47,03</span>
+</div>
+<span class="value" data-kind="pf">R$ 47,03</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="57.99">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 57,99</span>
+</div>
+<span class="value" data-kind="pmc">R$ 57,99</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="RIZI">
-        <div class="card-head">
-            <h3 class="prod">RIZI</h3>
-        </div>
-        <p class="apres">5,0mg 10 Comprimidos Revestidos</p>
-        <div class="prices">
-            <div class="price pf" data-pf="42.28">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 42,28</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 42,28</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="56.72">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 56,72</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 56,72</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">RIZI</h3>
+</div>
+<p class="apres">5,0mg 10 Comprimidos Revestidos</p>
+<div class="prices">
+<div class="price pf" data-pf="42.28">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 42,28</span>
+</div>
+<span class="value" data-kind="pf">R$ 42,28</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="56.72">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 56,72</span>
+</div>
+<span class="value" data-kind="pmc">R$ 56,72</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="RIZI">
-        <div class="card-head">
-            <h3 class="prod">RIZI</h3>
-        </div>
-        <p class="apres">5,0mg 30 Comprimidos Revestidos</p>
-        <div class="prices">
-            <div class="price pf" data-pf="126.9">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 126,90</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 126,90</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="170.23">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 170,23</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 170,23</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">RIZI</h3>
+</div>
+<p class="apres">5,0mg 30 Comprimidos Revestidos</p>
+<div class="prices">
+<div class="price pf" data-pf="126.9">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 126,90</span>
+</div>
+<span class="value" data-kind="pf">R$ 126,90</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="170.23">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 170,23</span>
+</div>
+<span class="value" data-kind="pmc">R$ 170,23</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="RIZI-M">
-        <div class="card-head">
-            <h3 class="prod">RIZI-M</h3>
-        </div>
-        <p class="apres">10mg+5mg Comprimidos 7un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="54.44">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 54,44</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 54,44</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="73.03">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 73,03</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 73,03</span>
-            </div>
-        </div>
-    </article>
-
+<div class="card-head">
+<h3 class="prod">RIZI-M</h3>
+</div>
+<p class="apres">10mg+5mg Comprimidos 7un</p>
+<div class="prices">
+<div class="price pf" data-pf="54.44">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 54,44</span>
+</div>
+<span class="value" data-kind="pf">R$ 54,44</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="73.03">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 73,03</span>
+</div>
+<span class="value" data-kind="pmc">R$ 73,03</span>
+</div>
+</div>
+</article>
 <article class="card" data-prod="RIZI-M">
-        <div class="card-head">
-            <h3 class="prod">RIZI-M</h3>
-        </div>
-        <p class="apres">10mg+5mg Comprimidos 14un</p>
-        <div class="prices">
-            <div class="price pf" data-pf="108.91">
-                <div class="left">
-                  <span class="label">PF 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 108,91</span>
-                </div>
-                <span class="value" data-kind="pf">R$ 108,91</span>
-            </div>
-            <div class="divider"></div>
-            <div class="price pmc" data-pmc="146.1">
-                <div class="left">
-                  <span class="label">PMC 18%</span>
-                  <span class="orig" aria-label="preço original">R$ 146,10</span>
-                </div>
-                <span class="value" data-kind="pmc">R$ 146,10</span>
-            </div>
-        </div>
-    </article>
+<div class="card-head">
+<h3 class="prod">RIZI-M</h3>
+</div>
+<p class="apres">10mg+5mg Comprimidos 14un</p>
+<div class="prices">
+<div class="price pf" data-pf="108.91">
+<div class="left">
+<span class="label">PF 18%</span>
+<span aria-label="preço original" class="orig">R$ 108,91</span>
+</div>
+<span class="value" data-kind="pf">R$ 108,91</span>
+</div>
+<div class="divider"></div>
+<div class="price pmc" data-pmc="146.1">
+<div class="left">
+<span class="label">PMC 18%</span>
+<span aria-label="preço original" class="orig">R$ 146,10</span>
+</div>
+<span class="value" data-kind="pmc">R$ 146,10</span>
+</div>
+</div>
+</article>
 </section>
-
-    <div id="emptyState" class="empty">Nenhum item encontrado para sua busca/filtragem.</div>
-    <div class="footer-space" aria-hidden="true"></div>
-  </main>
-
-  <!-- Toolbar inferior com ações rápidas -->
-  <nav class="toolbar" role="navigation" aria-label="Ações rápidas">
-    <button id="scrollTop" class="t-btn" type="button" title="Topo">
-      <span>Topo</span>
-    </button>
-    
-    <button id="resetBtn" class="t-btn" type="button" title="Redefinir filtros">
-      <span>Redefinir</span>
-    </button>
-    
-  </nav>
-
+<div class="empty" id="emptyState">Nenhum item encontrado para sua busca/filtragem.</div>
+<div aria-hidden="true" class="footer-space"></div>
+</main>
+<!-- Toolbar inferior com ações rápidas -->
+<nav aria-label="Ações rápidas" class="toolbar" role="navigation">
+<button class="t-btn" id="scrollTop" title="Topo" type="button">
+<span>Topo</span>
+</button>
+<button class="t-btn" id="resetBtn" title="Redefinir filtros" type="button">
+<span>Redefinir</span>
+</button>
+</nav>
 <script>
 /* ===== Util ===== */
 const $ = (sel, el=document) => el.querySelector(sel);
@@ -2448,7 +2360,6 @@ applyDiscounts();
 applyFilters();
 updateCounter();
 </script>
-
 <script>
 (function(){
   const THEMES = ["laranja","azul","verde","branco","preto"];
@@ -2484,6 +2395,5 @@ updateCounter();
   window.__setTheme = setThemeHard;
 })();
 </script>
-
 </body>
 </html>
