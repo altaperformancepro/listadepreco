@@ -2395,5 +2395,106 @@ updateCounter();
   window.__setTheme = setThemeHard;
 })();
 </script>
+
+<!-- ====== BANNER AZUL FIXO + COMPARTILHAMENTO (SOMENTE PMC) ====== -->
+<style>
+#shareHint {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 10000;
+  background: var(--brand);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  padding: 10px 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,.25);
+  letter-spacing: .2px;
+  font-size: 14px;
+}
+body.has-share-hint { padding-top: 48px; }
+
+.card.selectable { cursor: pointer; transition: transform .15s ease; }
+.card.selectable:hover { transform: translateY(-1px); }
+.card.selected { outline: 3px solid var(--brand); outline-offset: 2px; background: color-mix(in oklab, var(--brand) 12%, var(--card)); }
+
+#shareBarWrapper {
+  position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+  display: flex; gap: 10px; z-index: 9999; justify-content: center; flex-wrap: wrap;
+}
+#shareTextBtn, #clearSelBtn {
+  background: var(--brand); color: #fff; font-weight: 700; border-radius: 12px;
+  padding: 12px 22px; box-shadow: 0 6px 16px rgba(0,0,0,.25); cursor: pointer;
+  border: none; font-size: 15px; transition: opacity .2s ease;
+}
+#clearSelBtn { background: #555; }
+#shareTextBtn.disabled { opacity: .4; pointer-events: none; }
+</style>
+
+<script>
+window.addEventListener("load", function(){
+  // Banner fixo azul
+  const hint = document.createElement('div');
+  hint.id = 'shareHint';
+  hint.textContent = '🧾 Selecione os produtos que deseja compartilhar 👇';
+  document.body.prepend(hint);
+  document.body.classList.add('has-share-hint');
+
+  const cards = document.querySelectorAll('.card');
+  if (!cards.length) return;
+
+  // Barra inferior
+  const wrap = document.createElement('div');
+  wrap.id = 'shareBarWrapper';
+  const shareBtn = document.createElement('button');
+  shareBtn.id = 'shareTextBtn';
+  shareBtn.textContent = '📤 Compartilhar (0)';
+  shareBtn.classList.add('disabled');
+  const clearBtn = document.createElement('button');
+  clearBtn.id = 'clearSelBtn';
+  clearBtn.textContent = '❌ Limpar seleção';
+  wrap.appendChild(shareBtn);
+  wrap.appendChild(clearBtn);
+  document.body.appendChild(wrap);
+
+  // Seleção
+  cards.forEach(card => {
+    card.classList.add('selectable');
+    card.addEventListener('click', () => {
+      card.classList.toggle('selected');
+      const n = document.querySelectorAll('.card.selected').length;
+      shareBtn.classList.toggle('disabled', n === 0);
+      shareBtn.textContent = `📤 Compartilhar (${n})`;
+    });
+  });
+
+  // Compartilhar (somente PMC)
+  shareBtn.addEventListener('click', () => {
+    const selected = Array.from(document.querySelectorAll('.card.selected'));
+    if (!selected.length) return;
+
+    let mensagem = "🧾 *LISTA DE PREÇOS MANTECORP*\n\n";
+    selected.forEach(card => {
+      const nome = card.querySelector('.prod')?.textContent.trim() || "";
+      const apres = card.querySelector('.apres')?.textContent.trim() || "";
+      const pmc = card.querySelector('.value[data-kind=\"pmc\"]')?.textContent.trim() || "";
+      mensagem += `*${nome}*\n${apres}\n`;
+      if (pmc) mensagem += `- PMC: ${pmc}\n`;
+      mensagem += "-------------------------\n";
+    });
+    mensagem += "📅 Lista atualizada — Mantecorp";
+
+    const url = "https://wa.me/?text=" + encodeURIComponent(mensagem);
+    window.open(url, "_blank");
+  });
+
+  // Limpar seleção
+  clearBtn.addEventListener('click', () => {
+    document.querySelectorAll('.card.selected').forEach(c => c.classList.remove('selected'));
+    shareBtn.classList.add('disabled');
+    shareBtn.textContent = '📤 Compartilhar (0)';
+  });
+});
+</script>
+
 </body>
 </html>
